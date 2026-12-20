@@ -1,0 +1,4 @@
+panel,series,file_values,file_values_reproduced,bins,bins_with_file_values,bars_in_figure,bins_agreeing,tolerance,bar_outline_offset_from_grid,bins_read_under_curve
+Fig. 4b,Inter-device (impostor),200,200,52,41,41,52,0.5 axis units (half of one value),0.0012,3
+Fig. 4b,Intra-device (genuine),200,200,7,6,6,7,0.5 axis units (half of one value),0.0020,0
+Supplementary Fig. 8g,Randomness score,100,100,20,18,18,20,0.5 axis units (half of one value),0.0006,0
