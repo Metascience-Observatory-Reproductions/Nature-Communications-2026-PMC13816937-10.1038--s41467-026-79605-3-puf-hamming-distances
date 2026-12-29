@@ -270,6 +270,7 @@ cover the rest of the reproduction.
 | `compare.csv` | published, generated and difference for every cell |
 | `checks.py` | the supporting observations |
 | `make_overlays.py` | reads the published histograms, writes `figure_points.csv`, `figure_comparison.csv` and `overlays/` |
+| `fetch_sources.py` | downloads the published PDFs that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `figure_points.csv` | one row per histogram bin: bar height read off the figure, file count |
 | `figure_comparison.csv` | per-histogram counts |
 | `overlays/` | the two replots |
@@ -283,7 +284,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
-python make_overlays.py   # needs sources/10.1038--s41467-026-79605-3.pdf and sources/41467_2026_79605_MOESM1_ESM.pdf (PMC13816937)
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py
 ```
 
